@@ -1,0 +1,17 @@
+@model IEnumerable<PROGRA_1.Models.Producto>
+
+<h2>Productos para Mascotas</h2>
+
+<table border="1">
+    <tr>
+        <th>Nombre</th>
+        <th>Precio</th>
+    </tr>
+    @foreach(var p in Model)
+    {
+        <tr>
+            <td>@p.Nombre</td>
+            <td>S/. @p.Precio</td>
+        </tr>
+    }
+</table>

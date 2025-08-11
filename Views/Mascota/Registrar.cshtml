@@ -1,0 +1,21 @@
+@model PROGRA_1.Models.Mascota
+
+<h2>Registro de Mascota</h2>
+
+<form asp-action="Registrar" method="post">
+    <label>Nombre:</label>
+    <input asp-for="Nombre" /><br />
+
+    <label>Raza:</label>
+    <input asp-for="Raza" /><br />
+
+    <label>Edad:</label>
+    <input asp-for="Edad" type="number" /><br />
+
+    <button type="submit">Registrar</button>
+</form>
+
+@if(ViewBag.Mensaje != null)
+{
+    <p>@ViewBag.Mensaje</p>
+}
